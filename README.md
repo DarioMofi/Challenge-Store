@@ -11,3 +11,19 @@ Mínimo de 3 gráficos diferentes, que pueden incluir gráficos de barras, circu
 
 Enviar una recomendación:
 Después del análisis, escriba un texto explicando a qué tienda debería vender el Sr. João y por qué, basándose en los datos presentados.
+
+## Desarrollo
+En el proyecto se utilizaron metodos cuantitativos para determinar la mejor opcion de venta de una de las Tiendas, para una mejor visualizacion se implementaron graficos y mapas divido en los siguientes incisos:
+1.-  Análisis de facturación
+2.-  Ventas por categoría
+3.-  Calificación promedio de la tienda
+4.-  Productos más y menos vendidos
+5.-  Envío promedio por tienda
+6.-  Análisis Geografico
+
+
+### Bibliotecas
+Se hizo uso de las siguientes bibliotecas externas las cuales necesitan instalacion:
+Pandas --- import pandas as pd
+GeoPandas --- import geopandas as gpd
+Numpy --- import numpy as np
